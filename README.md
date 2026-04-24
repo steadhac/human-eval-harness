@@ -105,6 +105,18 @@ In plain terms: *"Is the quality gap between the two models consistent, or rando
 
 ---
 
+## Where this fits in a real pipeline
+
+In a real evaluation setup, the full pipeline looks like this:
+
+```
+Questions → LLM A + LLM B → responses.json → [this harness] → scores.json → metrics
+```
+
+This project covers the **last two steps**. The first step — calling the models via API and saving their outputs — is intentionally left out so the harness runs offline with no API key. `data/responses.json` stands in for that step: it contains pre-captured model outputs that a human evaluator can score.
+
+---
+
 ## Why this matters
 
 Human evaluation is the ground truth for LLM quality. This harness demonstrates:
