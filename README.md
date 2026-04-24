@@ -30,22 +30,22 @@ python main.py --response R003  # score one specific response
 flowchart TD
     A([python main.py]) --> B[Load responses.json]
     B --> C[Load scores.json]
-    C --> D{--report flag?}
-    D -- yes --> R[Show report]
-    D -- no --> E{--response flag?}
-    E -- yes --> F[Filter to single response]
-    E -- no --> G[All responses]
+    C --> D{report flag?}
+    D -->|yes| R[Show report]
+    D -->|no| E{response flag?}
+    E -->|yes| F[Filter to single response]
+    E -->|no| G[All responses]
     F & G --> H[Next response]
     H --> I{Already scored?}
-    I -- yes, no --rescore --> J[Skip]
-    I -- no, or --rescore --> K[Display question\nModel A · Model B]
-    K --> L[Collect quality A/B\npreference · notes]
+    I -->|yes, no rescore| J[Skip]
+    I -->|no, or rescore| K[Display question + Model A and B]
+    K --> L[Collect quality A/B, preference, notes]
     L --> M[Save to scores.json]
     M --> N{More responses?}
     J --> N
-    N -- yes --> H
-    N -- no --> R
-    R([Show aggregate stats\n+ Cohen's κ])
+    N -->|yes| H
+    N -->|no| R
+    R([Show aggregate stats and Cohen's kappa])
 ```
 
 1. Loads `data/responses.json` — pairs of Model A vs Model B answers
