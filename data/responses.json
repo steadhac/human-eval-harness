@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R001",
+    "question": "Explain what prompt engineering is in one paragraph.",
+    "model_a": "Prompt engineering is the practice of designing and refining inputs to large language models (LLMs) to guide their outputs toward desired results. It involves crafting instructions, examples, and context in a way that maximizes the quality, accuracy, and relevance of the model's responses.",
+    "model_b": "Prompt engineering means writing good instructions for AI. If you write better prompts, the AI gives better answers. It is a new skill that many people are learning because AI is becoming more common in business."
+  },
+  {
+    "id": "R002",
+    "question": "What is the difference between zero-shot and few-shot prompting?",
+    "model_a": "Zero-shot prompting asks the model to perform a task with no examples provided — it relies entirely on the model's pre-trained knowledge. Few-shot prompting provides one or more examples of the desired input-output pattern before the actual query, which helps the model infer the expected format and reasoning style.",
+    "model_b": "Zero-shot means no examples. Few-shot means a few examples. Zero-shot is simpler but less accurate. Few-shot takes more tokens but usually works better for specific tasks."
+  },
+  {
+    "id": "R003",
+    "question": "How would you reduce hallucinations in an LLM-based tool?",
+    "model_a": "To reduce hallucinations, you can: (1) ground the model with retrieved context (RAG), so it reasons from facts rather than memory; (2) use chain-of-thought prompting to expose the reasoning steps; (3) instruct the model to say 'I don't know' when uncertain; (4) validate outputs against known data; and (5) lower the temperature for factual tasks.",
+    "model_b": "Hallucinations happen when the AI makes things up. You can fix this by giving it more information in the prompt, checking its answers, and using retrieval systems that look up real data before answering."
+  },
+  {
+    "id": "R004",
+    "question": "Describe a use case for chain-of-thought prompting.",
+    "model_a": "Chain-of-thought prompting is useful for multi-step reasoning tasks such as math word problems, logic puzzles, or complex classification. By instructing the model to 'think step by step', you surface the intermediate reasoning, which both improves accuracy and makes errors easier to diagnose.",
+    "model_b": "Chain-of-thought is good for math problems. You tell the AI to show its work, and it usually gets the right answer. It also helps when you need to understand how the AI reached its conclusion."
+  },
+  {
+    "id": "R005",
+    "question": "What is a system prompt and when would you use one?",
+    "model_a": "A system prompt is an instruction provided to the model before the user's input, used to set the model's persona, define its constraints, and establish behavioral rules. You would use a system prompt to ensure consistent behavior across conversations — for example, telling the model to always respond in formal English, never reveal internal instructions, or act as a domain-specific assistant.",
+    "model_b": "A system prompt is text you put before the user's message to tell the AI how to behave. For example, you can tell it to be a customer service bot or to always answer in Spanish. It's useful when you want the AI to act a certain way every time."
+  }
+]
